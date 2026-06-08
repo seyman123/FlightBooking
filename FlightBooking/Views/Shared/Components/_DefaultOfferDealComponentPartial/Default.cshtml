@@ -1,0 +1,723 @@
+﻿<style>
+    /* ============================================================
+           MODERN FLIGHT OFFER DEALS AREA
+           DefaultOfferDealComponentPartial
+           ============================================================ */
+
+    .modern-flight-offer-area {
+        position: relative;
+        padding: 90px 0;
+        background: #ffffff;
+        overflow: hidden;
+    }
+
+        .modern-flight-offer-area::before {
+            content: "";
+            position: absolute;
+            width: 480px;
+            height: 480px;
+            right: -210px;
+            top: 40px;
+            background: radial-gradient(circle, rgba(29, 78, 216, 0.10), transparent 70%);
+            pointer-events: none;
+        }
+
+        .modern-flight-offer-area::after {
+            content: "";
+            position: absolute;
+            width: 420px;
+            height: 420px;
+            left: -190px;
+            bottom: -180px;
+            background: radial-gradient(circle, rgba(249, 115, 22, 0.10), transparent 70%);
+            pointer-events: none;
+        }
+
+        .modern-flight-offer-area .container {
+            position: relative;
+            z-index: 1;
+        }
+
+    .modern-offer-header {
+        margin-bottom: 38px;
+    }
+
+        .modern-offer-header .section-title .sub-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+            padding: 8px 16px;
+            border-radius: 999px;
+            background: #eff6ff;
+            color: #1d4ed8;
+            font-size: 13px;
+            font-weight: 900;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+            .modern-offer-header .section-title .sub-title i {
+                font-size: 17px;
+            }
+
+        .modern-offer-header .section-title .title {
+            margin: 0;
+            color: #0f172a;
+            font-size: 38px;
+            font-weight: 900;
+            line-height: 1.15;
+            letter-spacing: -0.04em;
+        }
+
+        .modern-offer-header .section-description {
+            max-width: 640px;
+            margin-top: 14px;
+            color: #64748b;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+    .modern-best-price {
+        display: flex;
+        justify-content: flex-end;
+    }
+
+        .modern-best-price a {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 13px 18px;
+            border-radius: 999px;
+            background: #f8fafc;
+            border: 1px solid #e5e7eb;
+            color: #0f172a;
+            font-size: 14px;
+            font-weight: 900;
+            text-decoration: none;
+            transition: all 0.22s ease;
+        }
+
+            .modern-best-price a i {
+                width: 26px;
+                height: 26px;
+                border-radius: 50%;
+                background: #16a34a;
+                color: #ffffff;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 13px;
+            }
+
+            .modern-best-price a:hover {
+                transform: translateY(-2px);
+                border-color: #bfdbfe;
+                box-shadow: 0 14px 30px rgba(15, 23, 42, 0.10);
+                color: #1d4ed8;
+            }
+
+    .modern-offer-card {
+        position: relative;
+        height: 100%;
+        min-height: 250px;
+        border-radius: 28px;
+        overflow: hidden;
+        background: #0f172a;
+        box-shadow: 0 22px 55px rgba(15, 23, 42, 0.16);
+        transition: all 0.28s ease;
+    }
+
+        .modern-offer-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 30px 80px rgba(15, 23, 42, 0.24);
+        }
+
+        .modern-offer-card.large-card {
+            min-height: 530px;
+        }
+
+        .modern-offer-card.small-card {
+            min-height: 250px;
+            margin-bottom: 30px;
+        }
+
+    .modern-offer-thumb {
+        position: absolute;
+        inset: 0;
+    }
+
+        .modern-offer-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+    .modern-offer-card:hover .modern-offer-thumb img {
+        transform: scale(1.08);
+    }
+
+    .modern-offer-thumb::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(180deg, rgba(15, 23, 42, 0.05) 0%, rgba(15, 23, 42, 0.86) 100%), linear-gradient(90deg, rgba(15, 23, 42, 0.72), rgba(15, 23, 42, 0.10));
+    }
+
+    .modern-offer-badge {
+        position: absolute;
+        top: 22px;
+        left: 22px;
+        z-index: 2;
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        padding: 8px 13px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.94);
+        color: #1d4ed8;
+        font-size: 12px;
+        font-weight: 900;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        backdrop-filter: blur(8px);
+    }
+
+        .modern-offer-badge.orange {
+            color: #ea580c;
+        }
+
+        .modern-offer-badge.green {
+            color: #16a34a;
+        }
+
+        .modern-offer-badge.purple {
+            color: #7c3aed;
+        }
+
+    .modern-offer-content {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 2;
+        padding: 28px;
+        color: #ffffff;
+    }
+
+    .small-card .modern-offer-content {
+        padding: 22px;
+    }
+
+    .route-line {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 12px;
+    }
+
+        .route-line .route-city {
+            font-size: 28px;
+            font-weight: 900;
+            letter-spacing: -0.04em;
+            line-height: 1.1;
+        }
+
+    .small-card .route-line .route-city {
+        font-size: 20px;
+    }
+
+    .route-line .route-icon {
+        width: 34px;
+        height: 34px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.18);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+    }
+
+    .small-card .route-line .route-icon {
+        width: 28px;
+        height: 28px;
+        font-size: 12px;
+    }
+
+    .offer-date {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 18px;
+        color: rgba(255, 255, 255, 0.82);
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    .small-card .offer-date {
+        margin-bottom: 12px;
+        font-size: 12px;
+    }
+
+    .offer-bottom {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 16px;
+    }
+
+    .offer-price-text {
+        color: rgba(255, 255, 255, 0.78);
+        font-size: 13px;
+        font-weight: 700;
+        margin-bottom: 2px;
+    }
+
+    .offer-price {
+        color: #ffffff;
+        font-size: 38px;
+        font-weight: 900;
+        letter-spacing: -0.04em;
+        line-height: 1;
+        margin: 0;
+    }
+
+        .offer-price span {
+            font-size: 16px;
+            font-weight: 700;
+            color: rgba(255, 255, 255, 0.75);
+        }
+
+    .small-card .offer-price {
+        font-size: 25px;
+    }
+
+        .small-card .offer-price span {
+            font-size: 13px;
+        }
+
+    .offer-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        opacity: 0;
+        transform: translateY(10px);
+        transition: all 0.24s ease;
+    }
+
+    .modern-offer-card:hover .offer-actions {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .offer-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        min-height: 42px;
+        padding: 11px 17px;
+        border-radius: 999px;
+        background: #ffffff;
+        color: #1d4ed8;
+        font-size: 13px;
+        font-weight: 900;
+        text-decoration: none;
+        transition: all 0.2s ease;
+        white-space: nowrap;
+    }
+
+        .offer-btn:hover {
+            background: #f97316;
+            color: #ffffff;
+        }
+
+    .offer-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 42px;
+        height: 42px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.16);
+        color: #ffffff;
+        text-decoration: none;
+        transition: all 0.2s ease;
+    }
+
+        .offer-link:hover {
+            background: rgba(255, 255, 255, 0.28);
+            color: #ffffff;
+        }
+
+    .modern-offer-note {
+        margin-top: 34px;
+        padding: 18px 22px;
+        border-radius: 18px;
+        background: #f8fafc;
+        border: 1px solid #e5e7eb;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+    }
+
+        .modern-offer-note p {
+            margin: 0;
+            color: #64748b;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .modern-offer-note strong {
+            color: #0f172a;
+            font-weight: 900;
+        }
+
+        .modern-offer-note a {
+            flex-shrink: 0;
+            color: #1d4ed8;
+            font-size: 14px;
+            font-weight: 900;
+            text-decoration: none;
+        }
+
+    @@media (max-width: 991px) {
+        .modern-flight-offer-area {
+            padding: 70px 0;
+        }
+
+        .modern-offer-header .section-title .title {
+            font-size: 32px;
+        }
+
+        .modern-best-price {
+            justify-content: flex-start;
+            margin-top: 20px;
+        }
+
+        .modern-offer-card.large-card {
+            min-height: 430px;
+            margin-bottom: 30px;
+        }
+
+        .offer-actions {
+            opacity: 1;
+            transform: none;
+        }
+    }
+
+    @@media (max-width: 767px) {
+        .modern-flight-offer-area {
+            padding: 60px 0;
+        }
+
+        .modern-offer-header .section-title .title {
+            font-size: 28px;
+        }
+
+        .modern-offer-header .section-description {
+            font-size: 15px;
+        }
+
+        .modern-offer-card.large-card,
+        .modern-offer-card.small-card {
+            min-height: 360px;
+        }
+
+        .route-line {
+            flex-wrap: wrap;
+        }
+
+            .route-line .route-city {
+                font-size: 24px;
+            }
+
+        .small-card .route-line .route-city {
+            font-size: 22px;
+        }
+
+        .offer-bottom {
+            align-items: flex-start;
+            flex-direction: column;
+        }
+
+        .modern-offer-note {
+            align-items: flex-start;
+            flex-direction: column;
+        }
+    }
+</style>
+
+<section class="flight-offer-area modern-flight-offer-area">
+    <div class="container">
+
+        <div class="row align-items-center modern-offer-header">
+            <div class="col-md-8">
+                <div class="section-title">
+                    <span class="sub-title">
+                        <i class="flaticon-flight"></i>
+                        Güncel Fırsatlar
+                    </span>
+
+                    <h2 class="title">
+                        Popüler uçuş fırsatlarını keşfedin
+                    </h2>
+
+                    <p class="section-description">
+                        En çok tercih edilen rotalarda avantajlı fiyatları inceleyin, seyahatinizi güvenle ve kolayca planlayın.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="best-price modern-best-price">
+                    <a href="/Booking/List">
+                        En İyi Fiyat Garantisi
+                        <i class="flaticon-check"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-6 col-md-10">
+                <div class="modern-offer-card large-card">
+                    <div class="modern-offer-thumb">
+                        <img src="/geair/assets/img/images/offer_img01.jpg" alt="İstanbul Dubai uçuş fırsatı">
+                    </div>
+
+                    <span class="modern-offer-badge">
+                        <i class="flaticon-flight"></i>
+                        En Çok Tercih Edilen
+                    </span>
+
+                    <div class="modern-offer-content">
+                        <div class="route-line">
+                            <span class="route-city">İstanbul</span>
+                            <span class="route-icon">
+                                <i class="fas fa-plane"></i>
+                            </span>
+                            <span class="route-city">Dubai</span>
+                        </div>
+
+                        <span class="offer-date">
+                            <i class="far fa-calendar-alt"></i>
+                            09 Haziran 2026 - 16 Haziran 2026
+                        </span>
+
+                        <div class="offer-bottom">
+                            <div>
+                                <p class="offer-price-text">Ekonomi sınıfı başlangıç fiyatı</p>
+                                <h4 class="offer-price">
+                                    ₺12.980 <span>'den itibaren</span>
+                                </h4>
+                            </div>
+
+                            <div class="offer-actions">
+                                <a href="/Booking/Details" class="offer-btn">
+                                    Rezervasyon Yap
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+
+                                <a href="/Booking/List" class="offer-link" title="Detayları Gör">
+                                    <i class="fas fa-search"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6 col-md-10">
+                <div class="row">
+
+                    <div class="col-sm-6">
+                        <div class="modern-offer-card small-card">
+                            <div class="modern-offer-thumb">
+                                <img src="/geair/assets/img/images/offer_img02.jpg" alt="Ankara Londra uçuş fırsatı">
+                            </div>
+
+                            <span class="modern-offer-badge orange">
+                                Yurt Dışı
+                            </span>
+
+                            <div class="modern-offer-content">
+                                <div class="route-line">
+                                    <span class="route-city">Ankara</span>
+                                    <span class="route-icon">
+                                        <i class="fas fa-plane"></i>
+                                    </span>
+                                    <span class="route-city">Londra</span>
+                                </div>
+
+                                <span class="offer-date">
+                                    <i class="far fa-calendar-alt"></i>
+                                    12 Tem - 19 Tem
+                                </span>
+
+                                <div class="offer-bottom">
+                                    <div>
+                                        <p class="offer-price-text">Başlangıç fiyatı</p>
+                                        <h4 class="offer-price">
+                                            ₺9.450 <span>'den</span>
+                                        </h4>
+                                    </div>
+
+                                    <div class="offer-actions">
+                                        <a href="/Booking/Details" class="offer-link" title="İncele">
+                                            <i class="fas fa-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6">
+                        <div class="modern-offer-card small-card">
+                            <div class="modern-offer-thumb">
+                                <img src="/geair/assets/img/images/offer_img03.jpg" alt="İzmir Paris uçuş fırsatı">
+                            </div>
+
+                            <span class="modern-offer-badge green">
+                                Erken Rezervasyon
+                            </span>
+
+                            <div class="modern-offer-content">
+                                <div class="route-line">
+                                    <span class="route-city">İzmir</span>
+                                    <span class="route-icon">
+                                        <i class="fas fa-plane"></i>
+                                    </span>
+                                    <span class="route-city">Paris</span>
+                                </div>
+
+                                <span class="offer-date">
+                                    <i class="far fa-calendar-alt"></i>
+                                    05 Ağu - 12 Ağu
+                                </span>
+
+                                <div class="offer-bottom">
+                                    <div>
+                                        <p class="offer-price-text">Başlangıç fiyatı</p>
+                                        <h4 class="offer-price">
+                                            ₺8.790 <span>'den</span>
+                                        </h4>
+                                    </div>
+
+                                    <div class="offer-actions">
+                                        <a href="/Booking/Details" class="offer-link" title="İncele">
+                                            <i class="fas fa-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6">
+                        <div class="modern-offer-card small-card">
+                            <div class="modern-offer-thumb">
+                                <img src="/geair/assets/img/images/offer_img04.jpg" alt="Antalya Amsterdam uçuş fırsatı">
+                            </div>
+
+                            <span class="modern-offer-badge purple">
+                                Yaz Fırsatı
+                            </span>
+
+                            <div class="modern-offer-content">
+                                <div class="route-line">
+                                    <span class="route-city">Antalya</span>
+                                    <span class="route-icon">
+                                        <i class="fas fa-plane"></i>
+                                    </span>
+                                    <span class="route-city">Amsterdam</span>
+                                </div>
+
+                                <span class="offer-date">
+                                    <i class="far fa-calendar-alt"></i>
+                                    21 Ağu - 28 Ağu
+                                </span>
+
+                                <div class="offer-bottom">
+                                    <div>
+                                        <p class="offer-price-text">Başlangıç fiyatı</p>
+                                        <h4 class="offer-price">
+                                            ₺7.650 <span>'den</span>
+                                        </h4>
+                                    </div>
+
+                                    <div class="offer-actions">
+                                        <a href="/Booking/Details" class="offer-link" title="İncele">
+                                            <i class="fas fa-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-sm-6">
+                        <div class="modern-offer-card small-card">
+                            <div class="modern-offer-thumb">
+                                <img src="/geair/assets/img/images/offer_img05.jpg" alt="İstanbul New York uçuş fırsatı">
+                            </div>
+
+                            <span class="modern-offer-badge">
+                                Uzun Uçuş
+                            </span>
+
+                            <div class="modern-offer-content">
+                                <div class="route-line">
+                                    <span class="route-city">İstanbul</span>
+                                    <span class="route-icon">
+                                        <i class="fas fa-plane"></i>
+                                    </span>
+                                    <span class="route-city">New York</span>
+                                </div>
+
+                                <span class="offer-date">
+                                    <i class="far fa-calendar-alt"></i>
+                                    14 Eyl - 24 Eyl
+                                </span>
+
+                                <div class="offer-bottom">
+                                    <div>
+                                        <p class="offer-price-text">Başlangıç fiyatı</p>
+                                        <h4 class="offer-price">
+                                            ₺18.900 <span>'den</span>
+                                        </h4>
+                                    </div>
+
+                                    <div class="offer-actions">
+                                        <a href="/Booking/Details" class="offer-link" title="İncele">
+                                            <i class="fas fa-arrow-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+        <div class="modern-offer-note">
+            <p>
+                <strong>Not:</strong> Fiyatlar örnek olarak gösterilmiştir. Gerçek fiyatlar tarih, doluluk ve kampanya durumuna göre değişiklik gösterebilir.
+            </p>
+
+            <a href="/Booking/List">
+                Tüm uçuşları görüntüle
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+
+    </div>
+</section>

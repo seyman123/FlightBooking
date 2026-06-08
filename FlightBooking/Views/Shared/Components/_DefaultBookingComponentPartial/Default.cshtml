@@ -1,0 +1,17 @@
+﻿<div class="booking-area">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                
+                @await Component.InvokeAsync("_DefaultBookingTagComponentPartial")
+
+                <div class="booking-wrap">
+                    
+                    @await Component.InvokeAsync("_DefaultBookingTabMenuComponentPartial")
+                    
+                    @await Component.InvokeAsync("_DefaultBookingTabContentComponentPartial")
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

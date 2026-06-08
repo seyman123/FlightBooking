@@ -1,0 +1,355 @@
+﻿<style>
+    /* ============================================================
+           MODERN DESTINATION AREA
+           DefaultDestinationComponentPartial
+           ============================================================ */
+
+    .modern-destination-area {
+        position: relative;
+        padding: 105px 0;
+        overflow: hidden;
+        background-image: linear-gradient(90deg, rgba(91, 13, 49, 0.94) 0%, rgba(91, 13, 49, 0.86) 42%, rgba(15, 23, 42, 0.18) 100%), url('/geair/assets/img/bg/destination_bg.jpg');
+        background-size: cover;
+        background-position: center right;
+        background-repeat: no-repeat;
+    }
+
+        .modern-destination-area::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.10), transparent 28%), radial-gradient(circle at 55% 80%, rgba(249, 115, 22, 0.16), transparent 32%);
+            pointer-events: none;
+        }
+
+        .modern-destination-area .container {
+            position: relative;
+            z-index: 1;
+        }
+
+    .modern-destination-content {
+        max-width: 760px;
+    }
+
+    .modern-destination-area .section-title {
+        margin-bottom: 22px;
+    }
+
+        .modern-destination-area .section-title .sub-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 14px;
+            padding: 8px 16px;
+            border-radius: 999px;
+            background: #f59e0b;
+            color: #ffffff;
+            font-size: 13px;
+            font-weight: 900;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+            .modern-destination-area .section-title .sub-title i {
+                font-size: 16px;
+            }
+
+        .modern-destination-area .section-title .title {
+            max-width: 690px;
+            margin: 0;
+            color: #ffffff;
+            font-size: 46px;
+            font-weight: 900;
+            line-height: 1.12;
+            letter-spacing: -0.05em;
+        }
+
+    .modern-destination-area .destination-content > p {
+        max-width: 650px;
+        margin: 0 0 32px;
+        color: rgba(255, 255, 255, 0.86);
+        font-size: 17px;
+        line-height: 1.75;
+    }
+
+        .modern-destination-area .destination-content > p span {
+            color: #fbbf24;
+            font-weight: 900;
+        }
+
+    .modern-destination-stats {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        margin: 0 0 32px;
+        padding: 0;
+        list-style: none;
+    }
+
+    .modern-destination-area .counter-item {
+        position: relative;
+        min-height: 120px;
+        padding: 26px 28px;
+        border-radius: 22px;
+        background: rgba(255, 255, 255, 0.96);
+        border: 1px solid rgba(255, 255, 255, 0.70);
+        box-shadow: 0 20px 50px rgba(15, 23, 42, 0.22);
+        overflow: hidden;
+        transition: all 0.25s ease;
+    }
+
+        .modern-destination-area .counter-item::before {
+            content: "";
+            position: absolute;
+            right: -40px;
+            top: -40px;
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            background: rgba(91, 13, 49, 0.08);
+            pointer-events: none;
+        }
+
+        .modern-destination-area .counter-item:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 28px 70px rgba(15, 23, 42, 0.28);
+        }
+
+    .modern-destination-area .counter-content {
+        position: relative;
+        z-index: 1;
+    }
+
+        .modern-destination-area .counter-content .count {
+            margin: 0 0 5px;
+            color: #111827;
+            font-size: 36px;
+            font-weight: 900;
+            line-height: 1;
+            letter-spacing: -0.04em;
+        }
+
+        .modern-destination-area .counter-content p {
+            margin: 0;
+            color: #7a2e57;
+            font-size: 14px;
+            font-weight: 800;
+        }
+
+    .modern-destination-area .counter-icon {
+        position: absolute;
+        right: 26px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #7a2e57;
+        opacity: 0.95;
+        font-size: 46px;
+        z-index: 1;
+    }
+
+        .modern-destination-area .counter-icon i {
+            line-height: 1;
+        }
+
+    .modern-destination-bottom {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        flex-wrap: wrap;
+        margin-top: 10px;
+    }
+
+        .modern-destination-bottom p {
+            margin: 0;
+            color: rgba(255, 255, 255, 0.90);
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .modern-destination-bottom a {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            min-height: 46px;
+            padding: 12px 22px;
+            border-radius: 999px;
+            background: linear-gradient(135deg, #f59e0b, #f97316);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 900;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            text-decoration: none;
+            box-shadow: 0 16px 35px rgba(249, 115, 22, 0.34);
+            transition: all 0.2s ease;
+        }
+
+            .modern-destination-bottom a:hover {
+                transform: translateY(-2px);
+                color: #ffffff;
+                box-shadow: 0 22px 48px rgba(249, 115, 22, 0.42);
+            }
+
+    .modern-destination-highlights {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-top: 28px;
+    }
+
+        .modern-destination-highlights span {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 9px 14px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.20);
+            color: rgba(255, 255, 255, 0.88);
+            font-size: 13px;
+            font-weight: 800;
+            backdrop-filter: blur(8px);
+        }
+
+            .modern-destination-highlights span i {
+                color: #fbbf24;
+                font-size: 14px;
+            }
+
+    @@media (max-width: 991px) {
+        .modern-destination-area {
+            padding: 85px 0;
+            background-position: center;
+        }
+
+            .modern-destination-area .section-title .title {
+                font-size: 38px;
+            }
+
+        .modern-destination-content {
+            max-width: 100%;
+        }
+    }
+
+    @@media (max-width: 767px) {
+        .modern-destination-area {
+            padding: 70px 0;
+            background-image: linear-gradient(90deg, rgba(91, 13, 49, 0.96) 0%, rgba(91, 13, 49, 0.92) 100%), url('/geair/assets/img/bg/destination_bg.jpg');
+        }
+
+            .modern-destination-area .section-title .title {
+                font-size: 31px;
+            }
+
+            .modern-destination-area .destination-content > p {
+                font-size: 15px;
+            }
+
+        .modern-destination-stats {
+            grid-template-columns: 1fr;
+        }
+
+        .modern-destination-area .counter-item {
+            padding: 24px;
+        }
+
+        .modern-destination-bottom {
+            align-items: flex-start;
+            flex-direction: column;
+        }
+    }
+</style>
+
+<section class="destination-area destination-bg modern-destination-area">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8">
+
+                <div class="modern-destination-content">
+
+                    <div class="section-title">
+                        <span class="sub-title">
+                            <i class="flaticon-flight"></i>
+                            Seyahat Avantajları
+                        </span>
+
+                        <h2 class="title">
+                            Yeni rotalar keşfedin, seyahatinizi avantajlı fiyatlarla planlayın
+                        </h2>
+                    </div>
+
+                    <div class="destination-content">
+                        <p>
+                            Yurt içi ve yurt dışı uçuşlarda en uygun seçenekleri karşılaştırın,
+                            rezervasyonunuzu kolayca oluşturun ve seyahatinizi
+                            <span>güvenli şekilde</span> yönetin.
+                        </p>
+
+                        <ul class="modern-destination-stats">
+                            <li>
+                                <div class="counter-item">
+                                    <div class="counter-content">
+                                        <h2 class="count">
+                                            <span class="odometer" data-count="5830"></span>+
+                                        </h2>
+                                        <p>Mutlu Yolcu</p>
+                                    </div>
+
+                                    <div class="counter-icon">
+                                        <i class="flaticon-group"></i>
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li>
+                                <div class="counter-item">
+                                    <div class="counter-content">
+                                        <h2 class="count">
+                                            <span class="odometer" data-count="100"></span>%
+                                        </h2>
+                                        <p>Güvenli Rezervasyon</p>
+                                    </div>
+
+                                    <div class="counter-icon">
+                                        <i class="flaticon-globe"></i>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <div class="modern-destination-bottom">
+                            <p>
+                                Güncel kampanyaları inceleyin ve bir sonraki seyahatinizi bugünden planlamaya başlayın.
+                            </p>
+
+                            <a href="/Contact/Index">
+                                İletişime Geç
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+
+                        <div class="modern-destination-highlights">
+                            <span>
+                                <i class="fas fa-check"></i>
+                                Hızlı rezervasyon
+                            </span>
+
+                            <span>
+                                <i class="fas fa-check"></i>
+                                Güvenli ödeme
+                            </span>
+
+                            <span>
+                                <i class="fas fa-check"></i>
+                                Kolay bilet yönetimi
+                            </span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>

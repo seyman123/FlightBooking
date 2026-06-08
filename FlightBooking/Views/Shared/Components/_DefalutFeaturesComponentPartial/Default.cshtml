@@ -1,0 +1,339 @@
+﻿<style>
+    /* ============================================================
+           MODERN FEATURES AREA
+           Uçak bileti rezervasyon sistemi için modern bilgi kartları
+           ============================================================ */
+
+    .modern-features-area {
+        position: relative;
+        padding: 90px 0 60px;
+        background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+        overflow: hidden;
+    }
+
+        .modern-features-area::before {
+            content: "";
+            position: absolute;
+            width: 420px;
+            height: 420px;
+            right: -160px;
+            top: -180px;
+            background: radial-gradient(circle, rgba(29, 78, 216, 0.12), transparent 70%);
+            pointer-events: none;
+        }
+
+        .modern-features-area::after {
+            content: "";
+            position: absolute;
+            width: 360px;
+            height: 360px;
+            left: -140px;
+            bottom: -170px;
+            background: radial-gradient(circle, rgba(249, 115, 22, 0.10), transparent 70%);
+            pointer-events: none;
+        }
+
+        .modern-features-area .container {
+            position: relative;
+            z-index: 1;
+        }
+
+    .modern-features-header {
+        max-width: 720px;
+        margin: 0 auto 42px;
+        text-align: center;
+    }
+
+        .modern-features-header .section-subtitle {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+            padding: 8px 16px;
+            border-radius: 999px;
+            background: #eff6ff;
+            color: #1d4ed8;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+            .modern-features-header .section-subtitle i {
+                font-size: 17px;
+            }
+
+        .modern-features-header .section-title {
+            margin: 0 0 14px;
+            color: #0f172a;
+            font-size: 38px;
+            font-weight: 900;
+            line-height: 1.15;
+            letter-spacing: -0.04em;
+        }
+
+        .modern-features-header .section-description {
+            margin: 0;
+            color: #64748b;
+            font-size: 16px;
+            line-height: 1.75;
+        }
+
+    .modern-features-area .features-item {
+        position: relative;
+        height: 100%;
+        padding: 34px 30px;
+        background: rgba(255, 255, 255, 0.92);
+        border: 1px solid #e5e7eb;
+        border-radius: 26px;
+        box-shadow: 0 18px 48px rgba(15, 23, 42, 0.08);
+        overflow: hidden;
+        transition: all 0.28s ease;
+    }
+
+        .modern-features-area .features-item::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(29, 78, 216, 0.08), transparent 45%);
+            opacity: 0;
+            transition: opacity 0.28s ease;
+            pointer-events: none;
+        }
+
+        .modern-features-area .features-item:hover {
+            transform: translateY(-8px);
+            border-color: #bfdbfe;
+            box-shadow: 0 28px 70px rgba(15, 23, 42, 0.14);
+        }
+
+            .modern-features-area .features-item:hover::before {
+                opacity: 1;
+            }
+
+    .modern-features-area .features-icon {
+        position: relative;
+        width: 70px;
+        height: 70px;
+        margin-bottom: 24px;
+        border-radius: 22px;
+        background: linear-gradient(135deg, #1d4ed8, #2563eb);
+        color: #ffffff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 16px 34px rgba(29, 78, 216, 0.30);
+        z-index: 1;
+    }
+
+        .modern-features-area .features-icon.orange {
+            background: linear-gradient(135deg, #f97316, #fb923c);
+            box-shadow: 0 16px 34px rgba(249, 115, 22, 0.30);
+        }
+
+        .modern-features-area .features-icon.green {
+            background: linear-gradient(135deg, #16a34a, #22c55e);
+            box-shadow: 0 16px 34px rgba(22, 163, 74, 0.26);
+        }
+
+        .modern-features-area .features-icon i {
+            font-size: 34px;
+            line-height: 1;
+        }
+
+    .modern-features-area .features-content {
+        position: relative;
+        z-index: 1;
+    }
+
+        .modern-features-area .features-content .title {
+            margin: 0 0 12px;
+            color: #111827;
+            font-size: 21px;
+            font-weight: 900;
+            line-height: 1.25;
+            letter-spacing: -0.02em;
+        }
+
+        .modern-features-area .features-content p {
+            margin: 0;
+            color: #64748b;
+            font-size: 15px;
+            line-height: 1.75;
+        }
+
+    .modern-features-area .features-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 22px;
+        color: #1d4ed8;
+        font-size: 14px;
+        font-weight: 900;
+        text-decoration: none;
+        transition: all 0.2s ease;
+    }
+
+        .modern-features-area .features-link i {
+            font-size: 15px;
+            transition: transform 0.2s ease;
+        }
+
+        .modern-features-area .features-link:hover {
+            color: #0f2f6f;
+        }
+
+            .modern-features-area .features-link:hover i {
+                transform: translateX(4px);
+            }
+
+    .modern-features-area .features-badge {
+        position: absolute;
+        top: 24px;
+        right: 24px;
+        padding: 6px 11px;
+        border-radius: 999px;
+        background: #f8fafc;
+        border: 1px solid #e5e7eb;
+        color: #64748b;
+        font-size: 12px;
+        font-weight: 800;
+        z-index: 1;
+    }
+
+    @@media (max-width: 991px) {
+        .modern-features-area {
+            padding: 70px 0 45px;
+        }
+
+        .modern-features-header .section-title {
+            font-size: 32px;
+        }
+
+        .modern-features-area .features-item {
+            margin-bottom: 24px;
+        }
+    }
+
+    @@media (max-width: 575px) {
+        .modern-features-area {
+            padding: 60px 0 35px;
+        }
+
+        .modern-features-header {
+            margin-bottom: 32px;
+        }
+
+            .modern-features-header .section-title {
+                font-size: 27px;
+            }
+
+            .modern-features-header .section-description {
+                font-size: 15px;
+            }
+
+        .modern-features-area .features-item {
+            padding: 28px 24px;
+        }
+
+        .modern-features-area .features-icon {
+            width: 62px;
+            height: 62px;
+            border-radius: 20px;
+        }
+
+            .modern-features-area .features-icon i {
+                font-size: 30px;
+            }
+    }
+</style>
+
+<section class="features-area modern-features-area">
+    <div class="container">
+
+        <div class="modern-features-header">
+            <span class="section-subtitle">
+                <i class="flaticon-flight"></i>
+                Neden Bizi Tercih Etmelisiniz?
+            </span>
+
+            <h2 class="section-title">
+                Seyahatinizi daha kolay, hızlı ve güvenli planlayın
+            </h2>
+
+            <p class="section-description">
+                Uçuş arama, rezervasyon yönetimi ve ödeme işlemleriniz için modern ve kullanıcı dostu bir deneyim sunuyoruz.
+            </p>
+        </div>
+
+        <div class="row justify-content-center">
+
+            <div class="col-xl-4 col-lg-6 col-md-6 col-sm-10">
+                <div class="features-item">
+                    <span class="features-badge">7/24</span>
+
+                    <div class="features-icon">
+                        <i class="flaticon-help"></i>
+                    </div>
+
+                    <div class="features-content">
+                        <h6 class="title">Kesintisiz Destek</h6>
+                        <p>
+                            Rezervasyon, bilet değişikliği, iptal ve uçuş işlemlerinizde ihtiyaç duyduğunuz her an yanınızdayız.
+                        </p>
+
+                        <a href="#" class="features-link">
+                            Yardım merkezi
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-xl-4 col-lg-6 col-md-6 col-sm-10">
+                <div class="features-item">
+                    <span class="features-badge">Global</span>
+
+                    <div class="features-icon orange">
+                        <i class="flaticon-plane"></i>
+                    </div>
+
+                    <div class="features-content">
+                        <h6 class="title">Yurt İçi ve Yurt Dışı Uçuşlar</h6>
+                        <p>
+                            Popüler destinasyonlara ait uçuşları karşılaştırın, size en uygun saat ve fiyat seçeneklerini kolayca bulun.
+                        </p>
+
+                        <a href="#" class="features-link">
+                            Uçuşları keşfet
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-xl-4 col-lg-6 col-md-6 col-sm-10">
+                <div class="features-item">
+                    <span class="features-badge">Güvenli</span>
+
+                    <div class="features-icon green">
+                        <i class="flaticon-money-back-guarantee"></i>
+                    </div>
+
+                    <div class="features-content">
+                        <h6 class="title">Güvenli Ödeme ve Kolay İade</h6>
+                        <p>
+                            Biletinizi güvenli ödeme altyapısıyla satın alın, rezervasyon ve iade süreçlerinizi kolayca takip edin.
+                        </p>
+
+                        <a href="#" class="features-link">
+                            Detayları incele
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
